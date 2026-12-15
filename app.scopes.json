@@ -1,0 +1,16 @@
+{
+  "note": "Written by App Studio from the HighLevel operations the server code calls. Do not edit: the builder rewrites it.",
+  "registryVersion": "3d5912df1a9e3028",
+  "scopes": [
+    "contacts.write",
+    "opportunities.readonly",
+    "opportunities.write"
+  ],
+  "operations": [
+    "contacts.upsert-contact",
+    "opportunities.create-opportunity",
+    "opportunities.get-pipelines"
+  ],
+  "webhookEvents": [],
+  "scopeUnknown": []
+}
